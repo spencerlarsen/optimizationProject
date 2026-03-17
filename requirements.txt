@@ -1,0 +1,7 @@
+mujoco>=3.0
+scipy
+numpy
+imageio
+imageio[ffmpeg]
+matplotlib
+Pillow
